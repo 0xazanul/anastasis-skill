@@ -1,0 +1,16 @@
+# Engine (cloned separately)
+engine/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Temp
+*.tmp
+*.log
+/tmp/
